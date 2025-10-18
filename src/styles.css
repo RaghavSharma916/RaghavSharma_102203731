@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+:root{--sidebar:#1E1E1E;--accent:#b66b58}
+*{box-sizing:border-box}
+body,html,#root{height:100%;margin:0;font-family:Poppins, sans-serif;background:#151515;color:#fff}
+.app-root{display:flex;gap:20px;padding:20px;align-items:flex-start;min-height:100vh}
+.editor-panel{width:380px;background:var(--sidebar);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.editor-panel h2{color:#fff;margin:0 0 12px 0}
+.section{margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.03)}
+.field{display:flex;flex-direction:column;margin-bottom:10px}
+.field label{font-size:13px;color:#cfcfcf;margin-bottom:6px}
+.field input[type='number'], .field select, .field input[type='color']{padding:8px;border-radius:6px;border:1px solid #333;background:#fff;color:#000}
+.preview{flex:1;display:flex;align-items:center;justify-content:center}
+.preview-inner{width:100%;max-width:1200px;padding:28px;border-radius:12px;background:#fff;color:#000;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.card{display:flex;flex-direction:column;gap:16px;background:transparent}
+.top-row{display:flex;gap:20px;align-items:flex-start}
+.model-box{flex:1;display:flex;flex-direction:column;align-items:center;gap:12px}
+.gallery{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.gallery img{border-radius:var(--img-radius,8px);width:160px;height:auto;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.info{width:360px;display:flex;flex-direction:column;gap:12px}
+.title{font-size:20px;font-weight:600;margin:0}
+.price{font-size:18px;color:#333;font-weight:600}
+.buttons{display:flex;gap:12px}
+.btn-primary{background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;border:none;cursor:pointer;box-shadow:0 6px 14px rgba(182,107,88,0.12);transition:transform .12s ease,box-shadow .12s ease}
+.btn-secondary{background:#fff;color:#000;padding:10px 14px;border-radius:8px;border:1px solid #e6e6e6;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease}
+.btn-primary:hover,.btn-secondary:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,0.12)}
+.controls{display:flex;flex-direction:column;gap:8px}
+.small{font-size:12px;color:#666}
+
+
+/* App header */
+header{font-family: Poppins, sans-serif}
+
+
+/* --- FIXED HORIZONTAL LAYOUT --- */
+.app-container {
+  display: flex;
+  flex-direction: row;
+  background: #151515;
+  min-height: 100vh;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.side-panel {
+  width: 340px;
+  background: #1f1f1f;
+  padding: 20px;
+  border-right: 2px solid #333;
+  overflow-y: auto;
+}
+
+.preview-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+/* --- v6 Update: Align image to top --- */
+.preview-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;   /* Keep horizontally centered */
+  align-items: flex-start;   /* ✅ Move to top */
+  padding-top: 40px;         /* Add a bit of space from top */
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+}
+
+
+/* --- v7 Update: Top-aligned preview --- */
+.preview-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+}
